@@ -1,0 +1,666 @@
+{
+  "profiles": [
+    {
+      "id": "1",
+      "phoneNumber": "+1 212 555-1234",
+      "tags": [
+        "VIP",
+        "Frequent Buyer"
+      ],
+      "company": "Google LLC",
+      "industry": "Software",
+      "companySize": "Enterprise",
+      "website": "https://www.google.com",
+      "engagementScore": 85
+    },
+    {
+      "id": "2",
+      "phoneNumber": "+81 90-1234-5678",
+      "tags": [
+        "High AOV",
+        "Coupon User"
+      ],
+      "company": "Adobe Inc.",
+      "industry": "Hardware",
+      "companySize": "Large",
+      "website": "https://www.adobe.com",
+      "engagementScore": 65
+    },
+    {
+      "id": "3",
+      "phoneNumber": "+91 22-1234-5678",
+      "tags": [
+        "First-Time Buyer"
+      ],
+      "company": "DesignStudio",
+      "industry": "Retail",
+      "companySize": "Medium",
+      "website": "https://www.designstudio.com",
+      "engagementScore": 85
+    },
+    {
+      "id": "4",
+      "phoneNumber": "+1 212555-9012",
+      "tags": [
+        "Manual Review",
+        "International"
+      ],
+      "company": "Pentagram",
+      "industry": "Retail",
+      "companySize": "Medium",
+      "website": "https://www.pentagram.com",
+      "engagementScore": 80
+    },
+    {
+      "id": "5",
+      "phoneNumber": "+1 613-123-4567",
+      "tags": [
+        "Refund Risk",
+        "New Customer"
+      ],
+      "company": "Chevron",
+      "industry": "Retail",
+      "companySize": "Enterprise",
+      "website": "https://www.chevron.com",
+      "engagementScore": 90
+    },
+    {
+      "id": "6",
+      "phoneNumber": "+44 20-1234-5678",
+      "tags": [
+        "First-Time Buyer",
+        "High AOV"
+      ],
+      "company": "Adobe Inc.",
+      "industry": "Retail",
+      "companySize": "Large",
+      "website": "https://www.adobe.com",
+      "engagementScore": 70
+    },
+    {
+      "id": "7",
+      "phoneNumber": "+55 61-1234-5678",
+      "tags": [
+        "Coupon User",
+        "Manual Review"
+      ],
+      "company": "Slack",
+      "industry": "Hardware",
+      "companySize": "Medium",
+      "website": "https://www.slack.com",
+      "engagementScore": 60
+    },
+    {
+      "id": "8",
+      "phoneNumber": "+44 20-1234-5678",
+      "tags": [
+        "International"
+      ],
+      "company": "HubSpot",
+      "industry": "Hardware",
+      "companySize": "Medium",
+      "website": "https://www.hubspot.com",
+      "engagementScore": 50
+    },
+    {
+      "id": "9",
+      "phoneNumber": "+90 312-123-4567",
+      "tags": [
+        "High AOV",
+        "New Customer"
+      ],
+      "company": "Workday",
+      "industry": "Retail",
+      "companySize": "Enterprise",
+      "website": "https://www.workday.com",
+      "engagementScore": 78
+    },
+    {
+      "id": "10",
+      "phoneNumber": "+1 214-555-1234",
+      "tags": [
+        "First-Time Buyer",
+        "High AOV"
+      ],
+      "company": "Etsy",
+      "industry": "Software",
+      "companySize": "Large",
+      "website": "https://www.etsy.com",
+      "engagementScore": 82
+    },
+    {
+      "id": "11",
+      "phoneNumber": "+49 30-1234-5678",
+      "tags": [
+        "Coupon User",
+        "Manual Review"
+      ],
+      "company": "Zappos",
+      "industry": "Retail",
+      "companySize": "Large",
+      "website": "https://www.zappos.com",
+      "engagementScore": 55
+    },
+    {
+      "id": "12",
+      "phoneNumber": "+91 22-1234-5678",
+      "tags": [
+        "High AOV",
+        "New Customer"
+      ],
+      "company": "Wayfair",
+      "industry": "Hardware",
+      "companySize": "Large",
+      "website": "https://www.wayfair.com",
+      "engagementScore": 62
+    },
+    {
+      "id": "13",
+      "phoneNumber": "+1 416-555-1234",
+      "tags": [
+        "First-Time Buyer",
+        "High AOV"
+      ],
+      "company": "Chevron",
+      "industry": "Software",
+      "companySize": "Enterprise",
+      "website": "https://www.chevron.com",
+      "engagementScore": 60
+    },
+    {
+      "id": "14",
+      "phoneNumber": "+61 2 1234 5678",
+      "tags": [
+        "VIP",
+        "Manual Review"
+      ],
+      "company": "Slack",
+      "industry": "Retail",
+      "companySize": "Medium",
+      "website": "https://www.slack.com",
+      "engagementScore": 68
+    },
+    {
+      "id": "15",
+      "phoneNumber": "+44 20-1234-5678",
+      "tags": [
+        "High AOV",
+        "New Customer"
+      ],
+      "company": "DesignStudio",
+      "industry": "Retail",
+      "companySize": "Medium",
+      "website": "https://www.designstudio.com",
+      "engagementScore": 77
+    },
+    {
+      "id": "16",
+      "phoneNumber": "+61 0411 123 456",
+      "tags": [
+        "Frequent Buyer"
+      ],
+      "company": "Airbnb",
+      "industry": "Software",
+      "companySize": "Large",
+      "website": "https://www.airbnb.com",
+      "engagementScore": 88
+    }
+  ],
+  "notes": [
+    {
+      "id": "11382a66-5891-44f0-8e5a-0a1245c26c74",
+      "title": "Customer Feedback",
+      "author": "Pam Beesly",
+      "category": "Product Feedback",
+      "content": "Customer provided feedback on the new dashboard interface. They like the analytics features but requested more customization options.",
+      "tags": [
+        "Feedback",
+        "UI/UX",
+        "Dashboard"
+      ]
+    },
+    {
+      "id": "750bf73e-c3ff-4ffc-8b2c-e42f8bee009e",
+      "title": "Initial Requirements",
+      "author": "Michael Scott",
+      "category": "Requirements",
+      "content": "Documented the customer's initial requirements and specific needs for their implementation. They need integration with their existing CRM system.",
+      "tags": [
+        "Requirements",
+        "Integration",
+        "API"
+      ]
+    },
+    {
+      "id": "059fb311-f16f-4dcf-99e3-2d103bc5e0633",
+      "title": "Budget Discussion",
+      "author": "Michael Scott",
+      "category": "Financial",
+      "content": "Discussed budget constraints with the customer. They have approval for the base package but will need additional approval for the premium features.",
+      "tags": [
+        "Budget",
+        "Planning"
+      ]
+    }
+  ],
+  "documents": {
+    "quotes": [
+      {
+        "id": "doc-001",
+        "name": "Enterprise License Renewal Quote Q2-2025.pdf",
+        "type": "pdf",
+        "size": "1.2 MB",
+        "uploadedBy": "Michael Scott",
+        "uploadedByAvatar": "",
+        "uploadedByInitials": "MS",
+        "uploadedDate": "May 10, 2025",
+        "relativeTime": "2 days ago",
+        "status": "Sent",
+        "amount": "$75,000",
+        "expiryDate": "Jun 10, 2025"
+      },
+      {
+        "id": "doc-002",
+        "name": "API Integration Services Quote.pdf",
+        "type": "pdf",
+        "size": "845 KB",
+        "uploadedBy": "Jim Halpert",
+        "uploadedByAvatar": "/img/avatars/thumb-20.jpg",
+        "uploadedByInitials": "JH",
+        "uploadedDate": "Apr 28, 2025",
+        "relativeTime": "2 weeks ago",
+        "status": "Sent",
+        "amount": "$45,000",
+        "expiryDate": "May 28, 2025"
+      },
+      {
+        "id": "doc-003",
+        "name": "Data Migration Package Quote.docx",
+        "type": "docx",
+        "size": "632 KB",
+        "uploadedBy": "Michael Scott",
+        "uploadedByAvatar": "",
+        "uploadedByInitials": "MS",
+        "uploadedDate": "Apr 15, 2025",
+        "relativeTime": "1 month ago",
+        "status": "Accepted",
+        "amount": "$28,000",
+        "expiryDate": "May 15, 2025"
+      },
+      {
+        "id": "doc-010",
+        "name": "Implementation Requirements.xlsx",
+        "type": "xlsx",
+        "size": "1.7 MB",
+        "uploadedBy": "Dwight Schrute",
+        "uploadedByAvatar": "/img/avatars/thumb-18.jpg",
+        "uploadedByInitials": "DS",
+        "uploadedDate": "Mar 10, 2025",
+        "relativeTime": "2 months ago"
+      }
+    ],
+    "contracts": [
+      {
+        "id": "doc-004",
+        "name": "Enterprise License Agreement 2025.pdf",
+        "type": "pdf",
+        "size": "3.4 MB",
+        "uploadedBy": "Michael Scott",
+        "uploadedByAvatar": "",
+        "uploadedByInitials": "MS",
+        "uploadedDate": "Jan 15, 2025",
+        "relativeTime": "4 months ago",
+        "status": "Active",
+        "startDate": "Jan 15, 2025",
+        "endDate": "Jan 15, 2024"
+      },
+      {
+        "id": "doc-005",
+        "name": "Premium Support Contract.pdf",
+        "type": "pdf",
+        "size": "1.8 MB",
+        "uploadedBy": "Michael Scott",
+        "uploadedByAvatar": "",
+        "uploadedByInitials": "MS",
+        "uploadedDate": "Jan 15, 2025",
+        "relativeTime": "4 months ago",
+        "status": "Active",
+        "startDate": "Jan 15, 2025",
+        "endDate": "Jan 15, 2024"
+      },
+      {
+        "id": "doc-006",
+        "name": "Data Migration Services Agreement.docx",
+        "type": "docx",
+        "size": "1.1 MB",
+        "uploadedBy": "Jim Halpert",
+        "uploadedByAvatar": "/img/avatars/thumb-20.jpg",
+        "uploadedByInitials": "JH",
+        "uploadedDate": "Apr 16, 2025",
+        "relativeTime": "1 month ago",
+        "status": "Active",
+        "startDate": "Apr 20, 2025",
+        "endDate": "Jul 20, 2025"
+      }
+    ],
+    "invoices": [
+      {
+        "id": "doc-007",
+        "name": "Invoice #INV-2025-001.pdf",
+        "type": "pdf",
+        "size": "420 KB",
+        "uploadedBy": "Brittany Garcia",
+        "uploadedByAvatar": "/img/avatars/thumb-22.jpg",
+        "uploadedByInitials": "AM",
+        "uploadedDate": "Jan 20, 2025",
+        "relativeTime": "4 months ago",
+        "status": "Paid",
+        "amount": "$60,000",
+        "dueDate": "Feb 20, 2025",
+        "paidDate": "Feb 15, 2025"
+      },
+      {
+        "id": "doc-008",
+        "name": "Invoice #INV-2025-002.pdf",
+        "type": "pdf",
+        "size": "385 KB",
+        "uploadedBy": "Brittany Garcia",
+        "uploadedByAvatar": "/img/avatars/thumb-22.jpg",
+        "uploadedByInitials": "AM",
+        "uploadedDate": "Jan 20, 2025",
+        "relativeTime": "4 months ago",
+        "status": "Paid",
+        "amount": "$15,000",
+        "dueDate": "Feb 20, 2025",
+        "paidDate": "Feb 15, 2025"
+      },
+      {
+        "id": "doc-009",
+        "name": "Invoice #INV-2025-003.pdf",
+        "type": "pdf",
+        "size": "410 KB",
+        "uploadedBy": "Brittany Garcia",
+        "uploadedByAvatar": "/img/avatars/thumb-22.jpg",
+        "uploadedByInitials": "AM",
+        "uploadedDate": "Apr 20, 2025",
+        "relativeTime": "1 month ago",
+        "status": "Paid",
+        "amount": "$28,000",
+        "dueDate": "May 20, 2025",
+        "paidDate": "May 10, 2025"
+      }
+    ]
+  },
+  "deals": [
+    {
+      "id": "deal-001",
+      "name": "Enterprise License Renewal",
+      "type": "Renewal",
+      "status": "Negotiation",
+      "value": "$75,000",
+      "closeDate": "Jun 30, 2025",
+      "probability": 80,
+      "stage": 4,
+      "totalStages": 6,
+      "owner": "Michael Scott",
+      "ownerAvatar": "",
+      "ownerInitials": "MS",
+      "products": [
+        "Enterprise License (50 users)",
+        "Premium Support"
+      ],
+      "lastUpdated": "May 8, 2025",
+      "description": "Annual renewal of enterprise license with potential upgrade to premium tier.",
+      "notes": "Customer is considering adding 10 more user licenses and upgrading support package.",
+      "history": [
+        {
+          "date": "May 8, 2025",
+          "action": "Updated deal value from $65,000 to $75,000",
+          "type": "update",
+          "user": "Michael Scott"
+        },
+        {
+          "date": "May 1, 2025",
+          "action": "Changed stage from 'Discovery' to 'Negotiation'",
+          "type": "update",
+          "user": "Michael Scott"
+        },
+        {
+          "date": "Apr 15, 2025",
+          "action": "Created deal",
+          "type": "create",
+          "user": "Jim Halpert"
+        }
+      ],
+      "documents": [
+        {
+          "name": "Enterprise License Renewal Quote Q2-2025.pdf",
+          "date": "May 10, 2025",
+          "type": "pdf"
+        },
+        {
+          "name": "Product Comparison Sheet.xlsx",
+          "date": "Apr 28, 2025",
+          "type": "xlsx"
+        }
+      ],
+      "contacts": [
+        {
+          "name": "Sarah Johnson",
+          "role": "Primary Contact",
+          "email": "sarah.johnson@acme.com"
+        },
+        {
+          "name": "John Smith",
+          "role": "Technical Contact",
+          "email": "john.smith@acme.com"
+        }
+      ]
+    },
+    {
+      "id": "deal-002",
+      "name": "API Integration Services",
+      "type": "New Business",
+      "status": "Proposal Sent",
+      "value": "$45,000",
+      "closeDate": "Jul 15, 2025",
+      "probability": 60,
+      "stage": 3,
+      "totalStages": 6,
+      "owner": "Jim Halpert",
+      "ownerAvatar": "",
+      "ownerInitials": "JH",
+      "products": [
+        "Custom API Integration",
+        "Implementation Services"
+      ],
+      "lastUpdated": "Apr 28, 2025",
+      "description": "Custom API integration project to connect customer's CRM with our platform.",
+      "notes": "Technical assessment completed. Customer has budget approval but needs final sign-off from IT.",
+      "history": [
+        {
+          "date": "Apr 28, 2025",
+          "action": "Sent proposal document",
+          "type": "proposal",
+          "user": "Jim Halpert"
+        },
+        {
+          "date": "Apr 20, 2025",
+          "action": "Updated deal value from $40,000 to $45,000",
+          "type": "update",
+          "user": "Jim Halpert"
+        },
+        {
+          "date": "Apr 10, 2025",
+          "action": "Created deal",
+          "type": "create",
+          "user": "Jim Halpert"
+        }
+      ],
+      "documents": [
+        {
+          "name": "API Integration Proposal.pdf",
+          "date": "Apr 28, 2025",
+          "type": "pdf"
+        },
+        {
+          "name": "Technical Requirements.docx",
+          "date": "Apr 15, 2025",
+          "type": "docx"
+        }
+      ],
+      "contacts": [
+        {
+          "name": "Sarah Johnson",
+          "role": "Business Contact",
+          "email": "sarah.johnson@acme.com"
+        },
+        {
+          "name": "Mike Wilson",
+          "role": "IT Director",
+          "email": "mike.wilson@acme.com"
+        }
+      ]
+    },
+    {
+      "id": "deal-003",
+      "name": "Data Migration Package",
+      "type": "Upsell",
+      "status": "Closed-Won",
+      "value": "$28,000",
+      "closeDate": "Apr 15, 2025",
+      "probability": 100,
+      "stage": 6,
+      "totalStages": 6,
+      "owner": "Michael Scott",
+      "ownerAvatar": "",
+      "ownerInitials": "MS",
+      "products": [
+        "Data Migration Service",
+        "Data Validation Tools"
+      ],
+      "lastUpdated": "Apr 15, 2025",
+      "description": "One-time data migration service to import historical data into our platform.",
+      "notes": "Contract signed. Implementation scheduled to begin on May 1, 2025.",
+      "history": [
+        {
+          "date": "Apr 15, 2025",
+          "action": "Deal closed - Contract signed",
+          "type": "close",
+          "user": "Michael Scott"
+        },
+        {
+          "date": "Apr 10, 2025",
+          "action": "Changed stage from 'Negotiation' to 'Contract Sent'",
+          "type": "update",
+          "user": "Michael Scott"
+        },
+        {
+          "date": "Mar 28, 2025",
+          "action": "Created deal",
+          "type": "create",
+          "user": "Michael Scott"
+        }
+      ],
+      "documents": [
+        {
+          "name": "Data Migration Contract.pdf",
+          "date": "Apr 15, 2025",
+          "type": "pdf"
+        },
+        {
+          "name": "Migration Scope Document.pdf",
+          "date": "Apr 5, 2025",
+          "type": "pdf"
+        }
+      ],
+      "contacts": [
+        {
+          "name": "Sarah Johnson",
+          "role": "Primary Contact",
+          "email": "sarah.johnson@acme.com"
+        },
+        {
+          "name": "Lisa Brown",
+          "role": "Data Manager",
+          "email": "lisa.brown@acme.com"
+        }
+      ]
+    }
+  ],
+  "subscriptions": [
+    {
+      "id": "sub-001",
+      "name": "Enterprise Platform License",
+      "status": "Active",
+      "startDate": "Jan 15, 2025",
+      "renewalDate": "Jan 15, 2024",
+      "value": "$60,000/year",
+      "annualValue": "$60,000",
+      "monthlyValue": "$5,000",
+      "billingCycle": "Annual",
+      "products": [
+        "Core Platform",
+        "Analytics Module",
+        "User Management"
+      ],
+      "seats": 42,
+      "totalSeats": 50,
+      "description": "Enterprise license for core platform and key modules with 50 user seats.",
+      "paymentMethod": "Credit Card ending in 4242",
+      "autoRenew": true,
+      "invoices": [
+        {
+          "number": "INV-2025-001",
+          "date": "Jan 15, 2025",
+          "amount": "$60,000",
+          "status": "Paid"
+        }
+      ],
+      "history": [
+        {
+          "date": "Apr 28, 2025",
+          "action": "Added 2 user seats",
+          "type": "update",
+          "user": "Pam Beesly"
+        },
+        {
+          "date": "Jan 15, 2025",
+          "action": "Subscription activated",
+          "type": "update",
+          "user": "Michael Scott"
+        },
+        {
+          "date": "Jan 10, 2025",
+          "action": "Subscription created",
+          "type": "create",
+          "user": "Michael Scott"
+        }
+      ],
+      "contacts": [
+        {
+          "name": "Sarah Johnson",
+          "role": "Primary Contact",
+          "email": "sarah.johnson@acme.com"
+        },
+        {
+          "name": "John Smith",
+          "role": "Billing Contact",
+          "email": "john.smith@acme.com"
+        }
+      ],
+      "documents": [
+        {
+          "name": "Enterprise License Agreement 2025.pdf",
+          "date": "Jan 15, 2025",
+          "type": "pdf"
+        },
+        {
+          "name": "Invoice #INV-2025-001.pdf",
+          "date": "Jan 15, 2025",
+          "type": "pdf"
+        }
+      ]
+    }
+  ]
+}
